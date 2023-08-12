@@ -7,3 +7,7 @@ Android Source
 - [main/core/java/android/gesture/Gesture.java](https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/core/java/android/gesture/Gesture.java)
   - Gesture.serialize()
   - Gesture.deserialize()
+- [main/core/java/android/gesture/GestureStroke.java](https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/core/java/android/gesture/GestureStroke.java)
+  - GestureStroke.serialize()
+  - GestureStroke.deserialize()
+
